@@ -4,103 +4,133 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Green Box Kitchen – Cơm gạo lứt Healthy</title>
-<meta name="description" content="Green Box Kitchen – Cơm gạo lứt healthy tại Duy Tân, Cầu Giấy, Hà Nội. Đặt món qua Zalo/Hotline 0921133166.">
+<meta name="description" content="Green Box Kitchen – Cơm gạo lứt healthy. Ngõ 146 phố Trung Kính, Hà Nội. Hotline/Zalo 0921 133 166.">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --green:#1f5a32; --green-2:#2e7a45; --leaf:#7cb342; --mint:#eaf5e6; --mint-2:#d8ecd2;
-    --orange:#e8692c; --ink:#1b2a20; --muted:#5f6f64; --line:#d9e6d4; --white:#fff;
+    --green:#1f5a32; --green-2:#2e7a45; --leaf:#7cb342; --cream:#faf8ef; --mint:#eaf3df;
+    --line:#dde8d2; --ink:#1b2a20; --muted:#5f6f64; --orange:#b5532a;
   }
   *{box-sizing:border-box;margin:0;padding:0}
+  [hidden]{display:none!important}
   html{scroll-behavior:smooth}
-  body{font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--mint);line-height:1.5;-webkit-tap-highlight-color:transparent}
+  body{font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5;-webkit-tap-highlight-color:transparent}
   a{color:inherit}
-  button,input,select,textarea{font:inherit;color:inherit}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-  section{scroll-margin-top:66px}
-  .serif{font-family:"Lora",Georgia,serif}
+  button{font:inherit;color:inherit;cursor:pointer}
+  .wrap{max-width:820px;margin:0 auto;padding:0 14px}
+  section{scroll-margin-top:70px}
 
   /* Header */
-  header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
-  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-  .brand img{width:44px;height:44px;border-radius:10px;object-fit:cover}
-  .brand b{font-size:17px;color:var(--green);font-weight:800;line-height:1.1}
-  .brand small{display:block;font-size:11px;color:var(--muted);font-weight:500}
+  header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+  .brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--line)}
+  .brand b{display:block;font-size:17px;color:var(--green);font-weight:800;line-height:1.15;white-space:nowrap}
+  .brand small{display:block;font-size:11px;color:var(--muted);white-space:nowrap}
   .hcall{display:inline-flex;align-items:center;gap:6px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;white-space:nowrap}
+  @media(max-width:370px){.hcall span{display:none}.brand small{display:none}}
 
-  /* Hero */
-  .hero{background:linear-gradient(160deg,#fff 0%,var(--mint) 100%);padding:30px 0 26px;border-bottom:1px solid var(--line)}
-  .hero .wrap{display:grid;gap:18px;align-items:center}
-  .hero h1{font-family:"Lora",Georgia,serif;font-size:clamp(32px,8vw,52px);line-height:1.08;color:var(--green);letter-spacing:.5px}
-  .hero p.lead{color:var(--muted);font-size:16px;margin-top:10px;max-width:520px}
-  .soup{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;margin-top:14px}
-  .hero .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font-weight:700;border-radius:12px;padding:13px 20px;font-size:16px;transition:transform .12s,filter .12s}
-  .btn:active{transform:scale(.97)}
-  .btn-primary{background:var(--orange);color:#fff;box-shadow:0 6px 16px rgba(232,105,44,.28)}
-  .btn-green{background:var(--green);color:#fff}
-  .btn-outline{background:#fff;color:var(--green);border:2px solid var(--green)}
-  .btn-zalo{background:#0068ff;color:#fff}
-  .btn:disabled{opacity:.45;cursor:not-allowed}
-  .hero-img{position:relative}
-  .hero-img img{width:100%;border-radius:18px;box-shadow:0 14px 34px rgba(31,90,50,.18);display:block}
-  .hero-img .tag{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:12px;padding:8px 12px;font-size:13px;box-shadow:0 4px 12px rgba(0,0,0,.12)}
-  .hero-img .tag b{color:var(--orange);font-size:16px}
-  @media(min-width:820px){.hero .wrap{grid-template-columns:1.1fr 1fr}.hero{padding:48px 0 40px}}
-
-  /* Info strip */
-  .info{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 0}
-  .info div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;font-size:12.5px;color:var(--muted)}
-  .info b{display:block;color:var(--green);font-size:14px}
+  /* Intro strip */
+  .intro{text-align:center;padding:20px 0 6px}
+  .intro h1{font-family:"Lora",Georgia,serif;font-size:clamp(26px,7vw,38px);color:var(--green);line-height:1.15}
+  .intro p{color:var(--muted);font-size:14.5px;margin-top:6px}
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
 
   /* Menu */
-  .sec-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:34px 0 14px}
-  .sec-title h2{font-family:"Lora",Georgia,serif;font-style:italic;font-size:clamp(26px,6vw,34px);color:var(--green)}
-  .filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px;scrollbar-width:none}
-  .filters button{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;cursor:pointer;color:var(--muted)}
-  .filters button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
-  .grid{display:grid;gap:14px;grid-template-columns:1fr}
-  @media(min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}}
-  @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
-  .dish{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:box-shadow .2s,border-color .2s}
-  .dish.in-cart{border-color:var(--leaf);box-shadow:0 0 0 3px rgba(124,179,66,.25)}
-  .dish img{width:100%;aspect-ratio:307/224;object-fit:cover;display:block;background:var(--mint-2)}
-  .dish .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-  .dish .no{font-family:"Lora",serif;font-size:13px;color:var(--muted)}
-  .dish h3{font-size:17px;line-height:1.3;color:var(--green);font-weight:800}
-  .dish .badge{display:inline-block;font-size:11px;font-weight:700;background:var(--mint-2);color:var(--green);border-radius:999px;padding:2px 8px;margin-left:4px;vertical-align:middle}
-  .dish .desc{font-size:13.5px;color:var(--muted);flex:1}
-  .dish .row{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:10px}
-  .price{color:var(--orange);font-weight:800;font-size:20px}
-  .qty{display:flex;align-items:center;gap:4px;background:var(--mint);border-radius:999px;padding:3px}
-  .qty button{width:36px;height:36px;border-radius:50%;border:0;background:#fff;font-size:20px;font-weight:700;color:var(--green);cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.1)}
-  .qty button.add{background:var(--green);color:#fff}
-  .qty span{min-width:26px;text-align:center;font-weight:800}
-  .add-first{border:0;background:var(--green);color:#fff;font-weight:700;border-radius:999px;padding:9px 16px;cursor:pointer;font-size:14px}
+  .menu{display:grid;gap:14px;padding:14px 0 8px}
+  .menu figure{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(31,90,50,.10);border:1px solid var(--line)}
+  .menu img{display:block;width:100%;height:auto;cursor:zoom-in}
+  .hint{text-align:center;font-size:12.5px;color:var(--muted)}
 
-  /* Order */
-  .order{background:#fff;border-radius:20px;border:1px solid var(--line);padding:18px;display:grid;gap:18px}
-  @media(min-width:860px){.order{grid-template-columns:1fr 1fr;padding:26px}}
-  .order h3{font-size:17px;color:var(--green);margin-bottom:10px}
-  .cart-empty{color:var(--muted);font-size:14px;background:var(--mint);border-radius:12px;padding:14px;text-align:center}
-  .cart-line{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
-  .cart-line img{width:52px;height:40px;object-fit:cover;border-radius:8px}
-  .cart-line .n{font-size:14px;font-weight:600;line-height:1.3}
-  .cart-line .p{font-size:13px;color:var(--muted)}
-  .cart-line .qty button{width:30px;height:30px;font-size:17px}
-  .totals{margin-top:10px;font-size:14px;display:grid;gap:4px}
+  /* Contact */
+  .sec-title{font-family:"Lora",Georgia,serif;font-style:italic;font-size:clamp(26px,6vw,32px);color:var(--green);margin:26px 0 12px}
+  .contact{display:grid;gap:10px}
+  @media(min-width:640px){.contact{grid-template-columns:1fr 1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;text-decoration:none;min-width:0}
+  .card .ic{width:44px;height:44px;border-radius:12px;background:var(--mint);display:grid;place-items:center;flex:none;font-size:21px}
+  .card small{display:block;color:var(--muted);font-size:12.5px}
+  .card strong{display:block;color:var(--green);font-size:16px}
+  .card .go{margin-left:auto;font-size:13px;font-weight:700;color:var(--green);white-space:nowrap}
+  footer{margin-top:28px;background:var(--green);color:rgba(255,255,255,.85);text-align:center;padding:22px 16px 104px;font-size:13px}
+  footer b{color:#fff}
+
+  /* Floating order button */
+  .order-btn{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:40;border:0;background:var(--orange);color:#fff;font-weight:800;font-size:17px;padding:15px 34px;border-radius:999px;box-shadow:0 10px 26px rgba(181,83,42,.38);display:flex;align-items:center;gap:8px;white-space:nowrap}
+  .order-btn:active{transform:translateX(-50%) scale(.97)}
+  .badge{background:#fff;color:var(--orange);font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 8px;display:none}
+  .badge.show{display:inline-block}
+
+  /* Modals */
+  .modal{position:fixed;inset:0;z-index:60;background:rgba(15,30,20,.62);display:none;align-items:center;justify-content:center;padding:18px}
+  .modal.open{display:flex;animation:fade .25s ease-out}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  .box{position:relative;background:#fff;border-radius:22px;width:100%;max-width:420px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);animation:pop .3s ease-out}
+  @keyframes pop{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+  .close{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.95);font-size:22px;line-height:1;color:var(--green);box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2}
+  .voucher img{display:block;width:100%;height:auto;cursor:pointer}
+  .voucher .act{padding:12px 16px 16px;display:grid;gap:8px;text-align:center}
+  .btn{border:0;border-radius:12px;padding:13px 18px;font-weight:800;font-size:16px}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-link{border:0;background:none;color:var(--muted);font-size:14px;font-weight:600;padding:4px}
+  .got{display:none;background:var(--mint);border-radius:12px;padding:12px;color:var(--green);font-weight:700}
+  .got small{display:block;font-weight:500;color:var(--muted);margin-top:2px}
+  .voucher.done .got{display:block}
+  .voucher.done .claim,.voucher.done .btn-link{display:none}
+  .order-box{padding:26px 20px 22px;text-align:center}
+  .order-box h2{font-family:"Lora",Georgia,serif;color:var(--green);font-size:26px}
+  .order-empty{margin:16px 0 4px;border:2px dashed var(--line);border-radius:16px;padding:34px 16px;color:var(--muted);font-size:14.5px}
+  .zoom img{display:block;width:100%;height:auto}
+  .zoom .box{max-width:900px;max-height:92vh;overflow:auto}
+
+  /* Bảng đặt đơn */
+  .sheet{position:fixed;inset:0;z-index:50;background:var(--cream);display:none;flex-direction:column}
+  .sheet.open{display:flex;animation:up .28s ease-out}
+  @keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+  .sheet-head{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#fff;border-bottom:1px solid var(--line);flex:none}
+  .sheet-head h2{font-family:"Lora",Georgia,serif;color:var(--green);font-size:22px;flex:1}
+  .back{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;color:var(--green)}
+  .vtag{background:var(--mint);color:var(--green);font-weight:800;font-size:13px;border-radius:999px;padding:5px 10px}
+  .sheet-body{flex:1;overflow-y:auto;padding:4px 14px 100px;max-width:820px;width:100%;margin:0 auto;-webkit-overflow-scrolling:touch}
+  .step{font-size:17px;color:var(--green);margin:18px 0 10px;scroll-margin-top:10px}
+  .filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px;scrollbar-width:none}
+  .filters button{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;color:var(--muted)}
+  .filters button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+  .dishes{display:grid;gap:10px}
+  @media(min-width:640px){.dishes{grid-template-columns:1fr 1fr}}
+  .dish{display:grid;grid-template-columns:112px 1fr;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:box-shadow .2s,border-color .2s}
+  .dish.in{border-color:var(--leaf);box-shadow:0 0 0 3px rgba(124,179,66,.22)}
+  .dish img{width:100%;height:100%;min-height:118px;object-fit:cover;display:block;background:var(--mint)}
+  .dish .b{padding:9px 11px;display:flex;flex-direction:column;gap:2px;min-width:0}
+  .dish h4{font-size:14.5px;line-height:1.3;color:var(--ink)}
+  .dish h4 span{color:var(--muted);font-weight:600}
+  .dish .k{font-size:12px;color:var(--muted)}
+  .dish .row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:6px;padding-top:6px}
+  .price{color:var(--orange);font-weight:800;font-size:16.5px}
+  .qty{display:flex;align-items:center;gap:3px;background:var(--mint);border-radius:999px;padding:3px}
+  .qty button{width:32px;height:32px;border-radius:50%;border:0;background:#fff;font-size:19px;font-weight:700;color:var(--green);box-shadow:0 1px 3px rgba(0,0,0,.1);line-height:1}
+  .qty button.add,.plus{background:var(--green)!important;color:#fff!important}
+  .qty span{min-width:22px;text-align:center;font-weight:800}
+  .plus{width:36px;height:36px;border-radius:50%;border:0;font-size:22px;font-weight:700;line-height:1;box-shadow:0 2px 6px rgba(31,90,50,.3)}
+  .cart-empty{color:var(--muted);font-size:14px;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center}
+  .cart-line{display:grid;grid-template-columns:48px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .cart-line img{width:48px;height:40px;object-fit:cover;border-radius:8px}
+  .cart-line .n{font-size:13.5px;font-weight:600;line-height:1.3}
+  .cart-line .p{font-size:12.5px;color:var(--muted)}
+  .cart-line .qty button{width:28px;height:28px;font-size:16px}
+  .totals{margin-top:8px;font-size:14px;display:grid;gap:4px}
   .totals div{display:flex;justify-content:space-between}
+  .totals .disc{color:var(--green)}
   .totals .grand{font-size:18px;font-weight:800;color:var(--green);border-top:2px solid var(--line);padding-top:8px;margin-top:4px}
   .totals .grand span:last-child{color:var(--orange)}
   .fine{font-size:12.5px;color:var(--muted);margin-top:6px}
-  form{display:grid;gap:12px}
-  label{font-size:13px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px}
-  input,select,textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;font-size:15px}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--leaf);box-shadow:0 0 0 3px rgba(124,179,66,.2)}
+  form{display:grid;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+  form label{font-size:13px;font-weight:600;color:var(--muted);display:block;margin-bottom:4px}
+  form input,form select,form textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;font:inherit;font-size:15px;color:var(--ink)}
+  form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--leaf);box-shadow:0 0 0 3px rgba(124,179,66,.2)}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .seg{display:flex;gap:8px}
   .seg label.opt{flex:1;margin:0;display:flex;align-items:center;justify-content:center;gap:6px;border:1.5px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;color:var(--ink);font-size:14px}
@@ -108,60 +138,24 @@
   .seg label.opt:has(input:checked){border-color:var(--green);background:var(--mint)}
   .err{color:#c62828;font-size:12.5px;margin-top:4px;display:none}
   .invalid .err{display:block}
-  .invalid input,.invalid select{border-color:#e57373}
-  .alert{background:#fff4e5;border:1px solid #ffd59e;color:#8a5300;border-radius:12px;padding:10px 12px;font-size:13.5px}
-
-  /* Send panel */
-  .send{display:none;margin-top:6px;background:var(--mint);border-radius:14px;padding:14px;gap:10px}
-  .send.show{display:grid}
-  .send{text-align:center;justify-items:center;padding:22px 16px;border:2px solid var(--leaf)}
+  .invalid input{border-color:#e57373}
+  .alert{background:#fff4e5;border:1px solid #ffd59e;color:#8a5300;border-radius:12px;padding:10px 12px;font-size:13.5px;margin-bottom:10px}
+  .btn-orange{background:var(--orange);color:#fff;box-shadow:0 6px 16px rgba(181,83,42,.28)}
+  .sheet-bar{position:absolute;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--orange);color:#fff;text-decoration:none;border-radius:16px;padding:13px 18px;font-weight:700;box-shadow:0 10px 26px rgba(181,83,42,.4)}
+  .sheet-bar .cnt{background:#fff;color:var(--orange);border-radius:999px;min-width:26px;height:26px;display:inline-grid;place-items:center;font-size:14px;margin-right:8px;padding:0 6px}
+  .done{text-align:center;display:grid;justify-items:center;gap:10px;padding:26px 4px}
+  .done h3{font-size:22px;color:var(--green)}
   .ok-ic{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;font-size:34px;font-weight:800;display:grid;place-items:center;animation:pop .45s ease-out}
-  @keyframes pop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
-  .ok-title{font-size:22px!important;color:var(--green)!important;margin:4px 0 0!important}
   .ok-sub{font-size:14px;color:var(--muted)}
-  .ok-sub b{color:var(--ink);letter-spacing:.5px}
-  .ok-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;text-align:left;width:100%;display:grid;gap:4px}
+  .ok-sub b{color:var(--ink)}
+  .ok-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;text-align:left;width:100%;max-width:480px;display:grid;gap:4px}
   .ok-box .r{display:flex;justify-content:space-between;gap:10px}
-  .ok-box .kv span:first-child{white-space:nowrap;color:var(--muted)}.ok-box .kv span:last-child{text-align:right}
+  .ok-box .kv span:first-child{white-space:nowrap;color:var(--muted)}
+  .ok-box .kv span:last-child{text-align:right}
   .ok-box .t{border-top:1px dashed var(--line);margin-top:4px;padding-top:6px;font-weight:800;color:var(--green)}
   .ok-box .t span:last-child{color:var(--orange)}
-
-  /* Contact */
-  .contact{display:grid;gap:12px;margin-bottom:24px}
-  @media(min-width:760px){.contact{grid-template-columns:repeat(3,1fr)}}
-  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:flex-start;text-decoration:none}
-  .card .ic{width:42px;height:42px;border-radius:12px;background:var(--mint);display:grid;place-items:center;flex:none;font-size:20px}
-  .card small{display:block;color:var(--muted);font-size:12.5px}
-  .card strong{color:var(--green);font-size:16px}
-  footer{background:var(--green);color:rgba(255,255,255,.85);text-align:center;padding:24px 16px 110px;font-size:13px}
-  footer b{color:#fff}
-
-  /* Floating cart bar */
-  .cartbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none}
-  .cartbar.show{display:block}
-  .cartbar a{max-width:560px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--orange);color:#fff;text-decoration:none;border-radius:16px;padding:13px 18px;font-weight:700;box-shadow:0 10px 26px rgba(232,105,44,.4)}
-  .cartbar .cnt{background:#fff;color:var(--orange);border-radius:999px;min-width:26px;height:26px;display:inline-grid;place-items:center;font-size:14px;margin-right:8px;padding:0 6px}
-
-  .toast{position:fixed;left:50%;top:74px;transform:translateX(-50%) translateY(-20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:60;opacity:0;pointer-events:none;transition:.25s;max-width:90vw;text-align:center}
+  .toast{position:fixed;left:50%;top:76px;transform:translateX(-50%) translateY(-16px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;z-index:70;opacity:0;pointer-events:none;transition:.25s;max-width:90vw;text-align:center}
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-
-  /* Mobile tweaks */
-  .brand b,.brand small{white-space:nowrap}
-  @media(max-width:599px){
-    .brand b{font-size:15px}.brand small{font-size:10.5px}.brand img{width:40px;height:40px}
-    .hcall{padding:8px 12px;font-size:13px}
-    .hero{padding:22px 0 20px}
-    .hero-img img{height:190px;object-fit:cover}
-    .dish{display:grid;grid-template-columns:118px 1fr}
-    .dish img{height:100%;aspect-ratio:auto;min-height:150px}
-    .dish .body{padding:10px 12px 12px}
-    .dish h3{font-size:15px}
-    .dish .desc{font-size:12.5px}
-    .price{font-size:17px}
-    .qty button{width:32px;height:32px;font-size:18px}
-    .add-first{padding:8px 13px;font-size:13px}
-  }
-  @media(max-width:360px){.hcall span{display:none}}
 </style>
 </head>
 <body>
@@ -172,191 +166,207 @@
       <img src="img/logo.png" alt="Logo Green Box Kitchen">
       <span><b>Green Box Kitchen</b><small>Healthy food – Healthy life</small></span>
     </a>
-    <a class="hcall" href="tel:0921133166" aria-label="Gọi 0921133166">📞 <span>0921 133 166</span></a>
+    <a class="hcall" href="tel:0921133166" aria-label="Gọi 0921 133 166">📞 <span>0921 133 166</span></a>
   </div>
 </header>
 
-<div class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <h1>Cơm gạo lứt<br>Healthy</h1>
-      <p class="lead">Suất cơm gạo lứt đủ chất – ức gà, tôm, nấm và rau củ tươi – nấu mới mỗi ngày tại Duy Tân, Cầu Giấy.</p>
-      <span class="soup">🍲 Mỗi suất kèm 1 hộp canh (rau ngót hoặc cà chua, đổi theo ngày)</span>
-      <div class="cta">
-        <a class="btn btn-primary" href="#thuc-don">🛒 Đặt món ngay</a>
-        <a class="btn btn-outline" href="tel:0921133166">📞 Gọi đặt hàng</a>
-      </div>
-      <div class="info">
-        <div><b>Thứ 2 – Thứ 7</b>Phục vụ</div>
-        <div><b>9h00 – 14h00</b>Bữa trưa</div>
-        <div><b>17h00 – 20h00</b>Bữa tối</div>
-      </div>
-    </div>
-    <div class="hero-img">
-      <img src="img/mon-1.jpg" alt="Cơm gạo lứt ức gà áp chảo sốt nấm" width="307" height="224">
-      <div class="tag">Chỉ từ <b>45.000đ</b>/suất</div>
-    </div>
-  </div>
-</div>
-
-<main class="wrap">
+<main class="wrap" id="top">
   <section id="thuc-don">
-    <div class="sec-title"><h2>Thực đơn</h2></div>
-    <div class="filters" role="group" aria-label="Lọc món">
-      <button type="button" data-f="all" aria-pressed="true">Tất cả</button>
-      <button type="button" data-f="ga" aria-pressed="false">🍗 Món gà</button>
-      <button type="button" data-f="tom" aria-pressed="false">🦐 Món tôm</button>
-      <button type="button" data-f="chay" aria-pressed="false">🌿 Món chay</button>
+    <div class="menu">
+      <figure><img src="img/menu-1.jpg" alt="Thực đơn Green Box: món gà và món bò, giá và thông tin dinh dưỡng" width="1055" height="1491"></figure>
+      <figure><img src="img/menu-2.jpg" alt="Thực đơn Green Box: món tôm và món chay, giá và thông tin dinh dưỡng" width="1055" height="1491" loading="lazy"></figure>
     </div>
-    <div class="grid" id="grid"></div>
-  </section>
-
-  <section id="dat-hang">
-    <div class="sec-title"><h2>Đặt đơn</h2></div>
-    <div class="order">
-      <div>
-        <h3>1. Món bạn đã chọn</h3>
-        <div id="cart"></div>
-        <div class="totals" id="totals"></div>
-        <p class="fine">Giá áp dụng khi đặt qua Facebook/trực tiếp. Phí giao hàng (nếu có) sẽ được báo khi quán xác nhận đơn.</p>
-      </div>
-      <div>
-        <h3>2. Thông tin nhận hàng</h3>
-        <div class="alert" id="hoursNote" hidden></div>
-        <form id="form" novalidate>
-          <div class="f" data-k="name"><label for="name">Họ và tên *</label><input id="name" autocomplete="name" placeholder="Nguyễn Văn A"><div class="err">Vui lòng nhập tên</div></div>
-          <div class="f" data-k="phone"><label for="phone">Số điện thoại *</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"><div class="err">Số điện thoại chưa đúng (10 số)</div></div>
-          <div>
-            <label>Hình thức nhận</label>
-            <div class="seg">
-              <label class="opt"><input type="radio" name="ship" value="Giao tận nơi" checked> 🛵 Giao tận nơi</label>
-              <label class="opt"><input type="radio" name="ship" value="Tự đến lấy"> 🏠 Đến lấy</label>
-            </div>
-          </div>
-          <div class="f" data-k="addr" id="addrBox"><label for="addr">Địa chỉ giao hàng *</label><input id="addr" autocomplete="street-address" placeholder="Số nhà, ngõ, đường, phường…"><div class="err">Vui lòng nhập địa chỉ giao</div></div>
-          <div class="two">
-            <div><label for="meal">Bữa</label><select id="meal"><option>Trưa (9h–14h)</option><option>Tối (17h–20h)</option></select></div>
-            <div><label for="time">Giờ nhận mong muốn</label><select id="time"></select></div>
-          </div>
-          <div><label for="note">Ghi chú</label><textarea id="note" rows="2" placeholder="VD: ít cay, không dưa chuột, gọi trước khi giao…"></textarea></div>
-          <button type="submit" class="btn btn-primary" id="submitBtn">Xác nhận đơn hàng</button>
-        </form>
-
-        <div class="send" id="send">
-          <div class="ok-ic">✓</div>
-          <h3 class="ok-title">Đặt đơn hàng thành công!</h3>
-          <p class="ok-sub">Mã đơn: <b id="orderCode"></b></p>
-          <div class="ok-box" id="orderSummary"></div>
-          <p class="ok-sub">Cảm ơn bạn đã đặt món tại Green Box Kitchen 🌿</p>
-          <button type="button" class="btn btn-green" id="newOrder">Đặt đơn mới</button>
-          <p class="fine" style="text-align:center">Bản demo: đơn hàng chỉ mô phỏng, không được gửi tới quán.</p>
-        </div>
-      </div>
-    </div>
+    <p class="hint">Chạm vào ảnh để phóng to</p>
   </section>
 
   <section id="lien-he">
-    <div class="sec-title"><h2>Liên hệ</h2></div>
+    <h2 class="sec-title">Liên hệ</h2>
     <div class="contact">
-      <a class="card" href="tel:0921133166"><span class="ic">📞</span><span><small>Hotline / Zalo</small><strong>0921 133 166</strong></span></a>
+      <a class="card" href="tel:0921133166"><span class="ic">📞</span><span><small>SĐT / Zalo</small><strong>0921 133 166</strong></span><span class="go">Gọi</span></a>
       <div class="card"><span class="ic">👍</span><span><small>Facebook</small><strong>Green Box</strong></span></div>
-      <a class="card" href="https://www.google.com/maps/search/?api=1&query=Duy+T%C3%A2n%2C+C%E1%BA%A7u+Gi%E1%BA%A5y%2C+H%C3%A0+N%E1%BB%99i" target="_blank" rel="noopener"><span class="ic">📍</span><span><small>Địa chỉ</small><strong>Duy Tân, Cầu Giấy, Hà Nội</strong></span></a>
+      <div class="card"><span class="ic">🛵</span><span><small>Shopee Food / Grab Food</small><strong>Green Box</strong></span></div>
+      <a class="card" href="https://www.google.com/maps/search/?api=1&amp;query=Ng%C3%B5+146+Trung+K%C3%ADnh%2C+H%C3%A0+N%E1%BB%99i" target="_blank" rel="noopener"><span class="ic">📍</span><span><small>Địa chỉ · bấm để xem bản đồ</small><strong>Ngõ 146 phố Trung Kính</strong></span></a>
     </div>
   </section>
 </main>
 
 <footer>
   <b>Green Box Kitchen</b> – Healthy food, healthy life<br>
-  Thứ 2 – Thứ 7 · Trưa 9h00–14h00 · Tối 17h00–20h00<br>
-  Giá áp dụng khi đặt qua Facebook/trực tiếp. Giá trên app giao đồ ăn có thể khác.
+  Giá trong menu là giá bán qua Facebook. Món nào cũng kèm 1 phần canh.
 </footer>
 
-<div class="cartbar" id="cartbar"><a href="#dat-hang"><span><span class="cnt" id="cbCount">0</span>Xem đơn &amp; đặt hàng</span><span id="cbTotal">0đ</span></a></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="order-btn" type="button" id="orderBtn">🛒 Đặt đơn <span class="badge" id="vBadge">−10k</span></button>
+
+<!-- Voucher popup -->
+<div class="modal" id="voucherModal" role="dialog" aria-modal="true" aria-label="Voucher giảm 10k">
+  <div class="box voucher" id="voucherBox">
+    <button class="close" type="button" data-close aria-label="Đóng">×</button>
+    <img src="img/voucher.jpg" alt="Voucher giảm 10k cho 1 suất ăn – Nhận ngay" width="900" height="900" id="voucherImg">
+    <div class="act">
+      <button class="btn btn-green claim" type="button" id="claimBtn">🎁 Nhận voucher</button>
+      <div class="got">🎉 Bạn đã nhận voucher giảm 10k!<small>Voucher áp dụng cho 1 suất ăn khi đặt đơn.</small></div>
+      <button class="btn-link" type="button" data-close>Để sau</button>
+    </div>
+  </div>
+</div>
+
+<!-- Bảng đặt đơn -->
+<div class="sheet" id="orderSheet" role="dialog" aria-modal="true" aria-label="Đặt đơn">
+  <div class="sheet-head">
+    <button class="back" type="button" id="sheetClose" aria-label="Đóng">←</button>
+    <h2>Đặt đơn</h2>
+    <span class="vtag" id="vTag" hidden>🎁 −10k</span>
+  </div>
+  <div class="sheet-body" id="sheetBody">
+    <div id="orderMain">
+      <h3 class="step">1. Chọn món</h3>
+      <div class="filters" role="group" aria-label="Lọc món">
+        <button type="button" data-f="all" aria-pressed="true">Tất cả</button>
+        <button type="button" data-f="ga" aria-pressed="false">🍗 Gà</button>
+        <button type="button" data-f="bo" aria-pressed="false">🥩 Bò</button>
+        <button type="button" data-f="tom" aria-pressed="false">🦐 Tôm</button>
+        <button type="button" data-f="chay" aria-pressed="false">🍄 Chay</button>
+      </div>
+      <div class="dishes" id="dishes"></div>
+
+      <h3 class="step" id="stepCart">Món đã chọn</h3>
+      <div id="cart"></div>
+      <div class="totals" id="totals"></div>
+
+      <h3 class="step" id="stepInfo">2. Thông tin nhận hàng</h3>
+      <div class="alert" id="hoursNote" hidden></div>
+      <form id="form" novalidate>
+        <div class="f" data-k="name"><label for="name">Họ và tên *</label><input id="name" autocomplete="name" placeholder="Nguyễn Văn A"><div class="err">Vui lòng nhập tên</div></div>
+        <div class="f" data-k="phone"><label for="phone">Số điện thoại *</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"><div class="err">Số điện thoại chưa đúng (10 số)</div></div>
+        <div>
+          <label>Hình thức nhận</label>
+          <div class="seg">
+            <label class="opt"><input type="radio" name="ship" value="Giao tận nơi" checked> 🛵 Giao tận nơi</label>
+            <label class="opt"><input type="radio" name="ship" value="Tự đến lấy"> 🏠 Đến lấy</label>
+          </div>
+        </div>
+        <div class="f" data-k="addr" id="addrBox"><label for="addr">Địa chỉ giao hàng *</label><input id="addr" autocomplete="street-address" placeholder="Số nhà, ngõ, đường, phường…"><div class="err">Vui lòng nhập địa chỉ giao</div></div>
+        <div class="two">
+          <div><label for="meal">Bữa</label><select id="meal"><option>Trưa (9h–14h)</option><option>Tối (17h–20h)</option></select></div>
+          <div><label for="time">Giờ nhận mong muốn</label><select id="time"></select></div>
+        </div>
+        <div><label for="note">Ghi chú</label><textarea id="note" rows="2" placeholder="VD: ít cay, không dưa chuột, gọi trước khi giao…"></textarea></div>
+        <button type="submit" class="btn btn-orange">Xác nhận đơn hàng</button>
+      </form>
+    </div>
+
+    <div class="done" id="orderDone" hidden>
+      <div class="ok-ic">✓</div>
+      <h3>Đặt đơn hàng thành công!</h3>
+      <p class="ok-sub">Mã đơn: <b id="orderCode"></b></p>
+      <div class="ok-box" id="orderSummary"></div>
+      <p class="ok-sub">Cảm ơn bạn đã đặt món tại Green Box Kitchen 🌿</p>
+      <button type="button" class="btn btn-green" id="newOrder">Đặt đơn mới</button>
+      <p class="fine">Bản demo: đơn hàng chỉ mô phỏng, không được gửi tới quán.</p>
+    </div>
+  </div>
+  <a class="sheet-bar" href="#stepInfo" id="sheetBar" hidden><span><span class="cnt" id="cbCount">0</span>Điền thông tin nhận hàng</span><b id="cbTotal">0đ</b></a>
+</div>
+
+<!-- Phóng to menu -->
+<div class="modal zoom" id="zoomModal" role="dialog" aria-modal="true" aria-label="Xem thực đơn">
+  <div class="box">
+    <button class="close" type="button" data-close aria-label="Đóng">×</button>
+    <img id="zoomImg" alt="">
+  </div>
+</div>
 
 <script>
 (function(){
-  var PHONE='0921133166';
-  var MENU=[
-    {id:1,cat:'ga',name:'Cơm gạo lứt ức gà áp chảo sốt nấm',price:54000,desc:'Ức gà áp chảo, sốt nấm đùi gà, bông cải xanh, dưa chuột'},
-    {id:2,cat:'ga',name:'Cơm gạo lứt ức gà nướng mật ong',price:49000,desc:'Ức gà nướng mật ong, bắp cải, khoai lang, dưa chuột'},
-    {id:3,cat:'ga',name:'Cơm gạo lứt gà xào sả ớt',price:49000,desc:'Ức gà xào sả ớt, bông cải trắng, ngô ngọt'},
-    {id:4,cat:'tom',name:'Cơm gạo lứt tôm sốt xào bông cải',price:55000,desc:'Tôm nõn sốt, bông cải xanh, bông cải trắng'},
-    {id:5,cat:'tom',name:'Cơm gạo lứt trứng cuộn tôm',price:55000,desc:'Trứng cuộn tôm, bắp cải, dưa chuột'},
-    {id:6,cat:'chay',name:'Cơm gạo lứt nấm xào rau củ',price:45000,desc:'Nấm đùi gà, bông cải xanh, bắp cải, khoai lang, ngô ngọt',veg:true}
-  ];
-  var cart={};
   var $=function(id){return document.getElementById(id)};
+  function open(m){m.classList.add('open');document.body.style.overflow='hidden'}
+  function close(m){m.classList.remove('open');if(!document.querySelector('.modal.open'))document.body.style.overflow=''}
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click',function(e){if(e.target===m||e.target.closest('[data-close]'))close(m)});
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.modal.open').forEach(close)});
+
+  // Voucher: hiện ngay khi vào web
+  function claim(){
+    $('voucherBox').classList.add('done'); $('vBadge').classList.add('show');
+    setTimeout(function(){close($('voucherModal'))},1800);
+  }
+  $('claimBtn').addEventListener('click',claim);
+  $('voucherImg').addEventListener('click',claim);
+  window.addEventListener('load',function(){setTimeout(function(){open($('voucherModal'))},350)});
+
+  // ===== Đặt đơn =====
+  var MENU=[
+    {id:1,cat:'ga',name:'Cơm gạo lứt ức gà áp chảo sốt nấm',price:55000,kcal:506},
+    {id:2,cat:'ga',name:'Cơm gạo lứt ức gà nướng mật ong',price:49000,kcal:529},
+    {id:3,cat:'ga',name:'Cơm gạo lứt gà xào sả ớt',price:49000,kcal:513},
+    {id:4,cat:'ga',name:'Cơm gạo lứt gà xé sốt Thái',price:49000,kcal:515},
+    {id:5,cat:'ga',name:'Cơm gạo lứt gà sốt mắm tỏi',price:55000,kcal:547},
+    {id:6,cat:'bo',name:'Cơm gạo lứt bò xào bông cải cà rốt',price:65000,kcal:448},
+    {id:7,cat:'bo',name:'Cơm gạo lứt bò sốt tiêu đen',price:65000,kcal:461},
+    {id:8,cat:'tom',name:'Cơm gạo lứt tôm xào bông cải',price:55000,kcal:401},
+    {id:9,cat:'tom',name:'Cơm gạo lứt trứng cuộn tôm',price:55000,kcal:452},
+    {id:10,cat:'tom',name:'Cơm gạo lứt trứng tôm sốt cà chua',price:55000,kcal:521},
+    {id:11,cat:'tom',name:'Cơm gạo lứt tôm sốt Thái',price:55000,kcal:418},
+    {id:12,cat:'chay',name:'Cơm gạo lứt nấm xào rau củ',price:49000,kcal:453}
+  ];
+  var VOUCHER=10000, cart={}, filter='all';
   var money=function(n){return n.toLocaleString('vi-VN')+'đ'};
   var pad=function(n){return String(n).padStart(2,'0')};
+  var hasVoucher=function(){return $('voucherBox').classList.contains('done')};
+  function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(function(){t.classList.remove('show')},2200)}
 
-  function toast(msg){var t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(function(){t.classList.remove('show')},2600)}
-
-  // ---- Menu grid ----
-  function renderGrid(){
-    $('grid').innerHTML=MENU.map(function(m){
-      return '<article class="dish" data-cat="'+m.cat+'" id="dish-'+m.id+'">'+
-        '<img src="img/mon-'+m.id+'.jpg" alt="'+m.name+'" loading="lazy" width="307" height="224">'+
-        '<div class="body"><span class="no">'+pad(m.id)+'</span>'+
-        '<h3>'+m.name+(m.veg?'<span class="badge">Chay</span>':'')+'</h3>'+
-        '<p class="desc">'+m.desc+'</p>'+
-        '<div class="row"><span class="price">'+money(m.price)+'</span><span class="ctl" data-id="'+m.id+'"></span></div>'+
-        '</div></article>';
-    }).join('');
-    renderControls();
-  }
   function qtyHTML(id){
     var q=cart[id]||0;
-    if(!q) return '<button type="button" class="add-first" data-act="inc" data-id="'+id+'">+ Thêm</button>';
+    if(!q) return '<button type="button" class="plus" data-act="inc" data-id="'+id+'" aria-label="Thêm món">+</button>';
     return '<span class="qty"><button type="button" data-act="dec" data-id="'+id+'" aria-label="Bớt">−</button><span>'+q+'</span><button type="button" class="add" data-act="inc" data-id="'+id+'" aria-label="Thêm">+</button></span>';
   }
-  function renderControls(){
-    document.querySelectorAll('.ctl').forEach(function(el){
-      var id=+el.dataset.id; el.innerHTML=qtyHTML(id);
-      $('dish-'+id).classList.toggle('in-cart',!!cart[id]);
-    });
+  function renderDishes(){
+    $('dishes').innerHTML=MENU.filter(function(m){return filter==='all'||m.cat===filter}).map(function(m){
+      return '<article class="dish'+(cart[m.id]?' in':'')+'"><img src="img/mon-'+m.id+'.jpg" alt="'+m.name+'" loading="lazy" width="560" height="456">'+
+        '<div class="b"><h4><span>'+m.id+'.</span> '+m.name.replace('Cơm gạo lứt ','Cơm gạo lứt ')+'</h4><div class="k">🔥 '+m.kcal+' kcal · kèm canh</div>'+
+        '<div class="row"><span class="price">'+money(m.price)+'</span>'+qtyHTML(m.id)+'</div></div></article>';
+    }).join('');
   }
-  document.addEventListener('click',function(e){
-    var b=e.target.closest('[data-act]'); if(!b) return;
-    var id=+b.dataset.id;
-    if(b.dataset.act==='inc'){cart[id]=(cart[id]||0)+1; if(cart[id]===1) toast('Đã thêm: '+MENU[id-1].name);}
-    else {cart[id]=(cart[id]||0)-1; if(cart[id]<=0) delete cart[id];}
-    update();
-  });
-
-  // ---- Filters ----
-  document.querySelectorAll('.filters button').forEach(function(b){
-    b.addEventListener('click',function(){
-      document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-      var f=b.dataset.f;
-      document.querySelectorAll('.dish').forEach(function(d){d.style.display=(f==='all'||d.dataset.cat===f)?'':'none'});
-    });
-  });
-
-  // ---- Cart ----
-  function totals(){var n=0,s=0;for(var id in cart){n+=cart[id];s+=cart[id]*MENU[id-1].price}return{n:n,s:s}}
+  function totals(){var n=0,s=0;for(var id in cart){n+=cart[id];s+=cart[id]*MENU[id-1].price}var d=(n&&hasVoucher())?VOUCHER:0;return{n:n,s:s,d:d,t:s-d}}
   function renderCart(){
     var ids=Object.keys(cart);
-    if(!ids.length){$('cart').innerHTML='<div class="cart-empty">Chưa có món nào. Bấm <b>“+ Thêm”</b> ở thực đơn phía trên để chọn món.</div>';$('totals').innerHTML='';return}
+    if(!ids.length){$('cart').innerHTML='<div class="cart-empty">Chưa có món nào. Bấm dấu <b>+</b> ở món bạn muốn.</div>';$('totals').innerHTML='';return}
     $('cart').innerHTML=ids.map(function(id){var m=MENU[id-1];
       return '<div class="cart-line"><img src="img/mon-'+id+'.jpg" alt=""><div><div class="n">'+m.name+'</div><div class="p">'+money(m.price)+' × '+cart[id]+' = <b>'+money(m.price*cart[id])+'</b></div></div>'+qtyHTML(id)+'</div>';
     }).join('');
     var t=totals();
-    $('totals').innerHTML='<div><span>Số suất</span><span>'+t.n+' suất (kèm '+t.n+' hộp canh)</span></div><div class="grand"><span>Tạm tính</span><span>'+money(t.s)+'</span></div>';
+    $('totals').innerHTML='<div><span>Tạm tính ('+t.n+' suất, kèm canh)</span><span>'+money(t.s)+'</span></div>'+
+      (t.d?'<div class="disc"><span>🎁 Voucher giảm 10k</span><span>−'+money(t.d)+'</span></div>':'')+
+      '<div class="grand"><span>Tổng cộng</span><span>'+money(t.t)+'</span></div>';
   }
   function update(){
-    renderControls(); renderCart();
+    renderDishes(); renderCart();
     var t=totals();
-    $('cartbar').classList.toggle('show',t.n>0);
-    $('cbCount').textContent=t.n; $('cbTotal').textContent=money(t.s);
-    if($('send').classList.contains('show')){$('send').classList.remove('show');$('form').style.display='';}
+    $('sheetBar').hidden=!t.n; $('cbCount').textContent=t.n; $('cbTotal').textContent=money(t.t);
+    $('vTag').hidden=!hasVoucher();
   }
+  $('orderSheet').addEventListener('click',function(e){
+    var b=e.target.closest('[data-act]'); if(!b) return;
+    var id=+b.dataset.id;
+    if(b.dataset.act==='inc'){cart[id]=(cart[id]||0)+1; if(cart[id]===1) toast('Đã thêm: '+MENU[id-1].name);}
+    else {cart[id]--; if(cart[id]<=0) delete cart[id];}
+    update();
+  });
+  document.querySelectorAll('.filters button').forEach(function(b){
+    b.addEventListener('click',function(){
+      filter=b.dataset.f;
+      document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+      renderDishes();
+    });
+  });
 
-  // ---- Time slots ----
+  // Giờ nhận
   function fillTimes(){
     var lunch=$('meal').selectedIndex===0, opts=['Sớm nhất có thể'];
-    var start=lunch?9*60+30:17*60+30, end=lunch?14*60:20*60;
-    for(var m=start;m<=end;m+=30) opts.push(pad(Math.floor(m/60))+':'+pad(m%60));
+    var st=lunch?9*60+30:17*60+30, en=lunch?14*60:20*60;
+    for(var m=st;m<=en;m+=30) opts.push(pad(Math.floor(m/60))+':'+pad(m%60));
     $('time').innerHTML=opts.map(function(o){return '<option>'+o+'</option>'}).join('');
   }
   $('meal').addEventListener('change',fillTimes);
@@ -367,51 +377,52 @@
     else if(mins>14*60&&mins<17*60){msg='Đang ngoài giờ bữa trưa. Bạn có thể đặt trước cho bữa tối (17h–20h).';$('meal').selectedIndex=1;}
     else if(mins>20*60) msg='Quán đã hết giờ phục vụ hôm nay. Bạn có thể đặt trước cho ngày mai – ghi rõ vào phần ghi chú nhé.';
     else if(mins>=17*60) $('meal').selectedIndex=1;
-    if(msg){$('hoursNote').textContent='⏰ '+msg;$('hoursNote').hidden=false}
+    $('hoursNote').hidden=!msg; if(msg) $('hoursNote').textContent='⏰ '+msg;
   }
-
-  // ---- Ship toggle ----
   document.querySelectorAll('input[name=ship]').forEach(function(r){r.addEventListener('change',function(){
     $('addrBox').style.display=document.querySelector('input[name=ship]:checked').value==='Giao tận nơi'?'':'none';
   })});
 
-  // ---- Submit ----
   function setErr(k,bad){document.querySelector('.f[data-k='+k+']').classList.toggle('invalid',bad);return bad}
-  $('form').addEventListener('submit',function(e){
-    e.preventDefault();
-    if(!totals().n){toast('Bạn chưa chọn món nào');document.getElementById('thuc-don').scrollIntoView();return}
-    var phone=$('phone').value.replace(/[\s.\-]/g,'');
-    var bad=false;
-    bad=setErr('name',!$('name').value.trim())||bad;
-    bad=setErr('phone',!/^(0|\+84)\d{9}$/.test(phone))||bad;
-    var delivery=document.querySelector('input[name=ship]:checked').value==='Giao tận nơi';
-    bad=setErr('addr',delivery&&!$('addr').value.trim())||bad;
-    if(bad){toast('Vui lòng kiểm tra lại thông tin');return}
-    var t=totals(), ship=document.querySelector('input[name=ship]:checked').value;
-    var code='GB'+String(Date.now()).slice(-6);
-    var rows=Object.keys(cart).map(function(id){var m=MENU[id-1];return '<div class="r"><span>'+m.name+' × '+cart[id]+'</span><span>'+money(m.price*cart[id])+'</span></div>'}).join('');
-    rows+='<div class="r t"><span>Tổng cộng ('+t.n+' suất)</span><span>'+money(t.s)+'</span></div>';
-    rows+='<div class="r kv"><span>Người nhận</span><span>'+esc($('name').value.trim())+'</span></div>';
-    rows+='<div class="r kv"><span>Nhận hàng</span><span>'+(ship==='Giao tận nơi'?'Giao tận nơi':'Đến quán lấy')+' · '+$('meal').value.split(' ')[0]+', '+$('time').value+'</span></div>';
-    $('orderCode').textContent=code;
-    $('orderSummary').innerHTML=rows;
-    $('form').style.display='none'; $('hoursNote').hidden=true;
-    $('send').classList.add('show');
-    $('send').scrollIntoView({behavior:'smooth',block:'center'});
-  });
   ['name','phone','addr'].forEach(function(k){$(k).addEventListener('input',function(){setErr(k,false)})});
   function esc(x){return x.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-
+  $('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!totals().n){toast('Bạn chưa chọn món nào');$('dishes').scrollIntoView({behavior:'smooth'});return}
+    var phone=$('phone').value.replace(/[\s.\-]/g,'');
+    var delivery=document.querySelector('input[name=ship]:checked').value==='Giao tận nơi';
+    var bad=setErr('name',!$('name').value.trim());
+    bad=setErr('phone',!/^(0|\+84)\d{9}$/.test(phone))||bad;
+    bad=setErr('addr',delivery&&!$('addr').value.trim())||bad;
+    if(bad){toast('Vui lòng kiểm tra lại thông tin');var f=document.querySelector('.f.invalid');if(f)f.scrollIntoView({behavior:'smooth',block:'center'});return}
+    var t=totals();
+    var rows=Object.keys(cart).map(function(id){var m=MENU[id-1];return '<div class="r"><span>'+m.name+' × '+cart[id]+'</span><span>'+money(m.price*cart[id])+'</span></div>'}).join('');
+    if(t.d) rows+='<div class="r"><span>🎁 Voucher giảm 10k</span><span>−'+money(t.d)+'</span></div>';
+    rows+='<div class="r t"><span>Tổng cộng ('+t.n+' suất)</span><span>'+money(t.t)+'</span></div>';
+    rows+='<div class="r kv"><span>Người nhận</span><span>'+esc($('name').value.trim())+'</span></div>';
+    rows+='<div class="r kv"><span>Nhận hàng</span><span>'+(delivery?'Giao tận nơi':'Đến quán lấy')+' · '+$('meal').value.split(' ')[0]+', '+$('time').value+'</span></div>';
+    $('orderCode').textContent='GB'+String(Date.now()).slice(-6);
+    $('orderSummary').innerHTML=rows;
+    $('orderMain').hidden=true; $('orderDone').hidden=false; $('sheetBar').hidden=true;
+    $('sheetBody').scrollTop=0;
+  });
   $('newOrder').addEventListener('click',function(){
-    cart={}; $('form').reset(); $('form').style.display=''; $('addrBox').style.display=''; fillTimes(); hoursNote();
-    update(); document.getElementById('thuc-don').scrollIntoView({behavior:'smooth'});
+    cart={}; $('form').reset(); $('addrBox').style.display=''; fillTimes(); hoursNote();
+    $('orderDone').hidden=true; $('orderMain').hidden=false; update(); $('sheetBody').scrollTop=0;
   });
 
-  var orderVisible=false;
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(es){orderVisible=es[0].isIntersecting;$('cartbar').style.visibility=orderVisible?'hidden':'visible'},{threshold:0.05}).observe($('dat-hang'));
-  }
-  renderGrid(); renderCart(); fillTimes(); hoursNote();
+  function openSheet(){update();hoursNote();$('orderSheet').classList.add('open');document.body.style.overflow='hidden'}
+  function closeSheet(){$('orderSheet').classList.remove('open');document.body.style.overflow=''}
+  $('orderBtn').addEventListener('click',openSheet);
+  $('sheetClose').addEventListener('click',closeSheet);
+  $('sheetBar').addEventListener('click',function(e){e.preventDefault();$('stepInfo').scrollIntoView({behavior:'smooth'})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('orderSheet').classList.contains('open'))closeSheet()});
+  fillTimes();
+
+  // Phóng to menu
+  document.querySelectorAll('.menu img').forEach(function(img){
+    img.addEventListener('click',function(){$('zoomImg').src=img.src;$('zoomImg').alt=img.alt;open($('zoomModal'));$('zoomModal').querySelector('.box').scrollTop=0});
+  });
 })();
 </script>
 </body>
